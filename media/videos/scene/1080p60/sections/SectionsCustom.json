@@ -1,0 +1,26 @@
+[
+    {
+        "name": "\u5c55\u793a\u5706\u5f62",
+        "type": "default.normal",
+        "video": "SectionsCustom_0000_\u5c55\u793a\u5706\u5f62.mp4",
+        "width": 1920,
+        "height": 1080,
+        "nb_frames": "120",
+        "duration": "2.000000",
+        "avg_frame_rate": "60/1",
+        "codec_name": "h264",
+        "pix_fmt": "yuv420p"
+    },
+    {
+        "name": "\u5706\u53d8\u4e3a\u65b9\u5f62",
+        "type": "default.normal",
+        "video": "SectionsCustom_0001_\u5706\u53d8\u4e3a\u65b9\u5f62.mp4",
+        "width": 1920,
+        "height": 1080,
+        "nb_frames": "120",
+        "duration": "2.000000",
+        "avg_frame_rate": "60/1",
+        "codec_name": "h264",
+        "pix_fmt": "yuv420p"
+    }
+]
