@@ -8,3 +8,32 @@ wheels/
 
 # Virtual environments
 .venv
+venv/
+env/
+
+# Media files (太大，不需要上传)
+media/
+#(output_path)/
+*.mp4
+*.mp3
+*.wav
+
+# Test outputs
+test_output_*.mp4
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
